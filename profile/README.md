@@ -1,8 +1,17 @@
 <a href="https://umbra.me"><img src="https://github.com/umbra-me/.github/raw/main/profile/assets/banner.svg" alt="Umbra: software that stays on your machine" width="100%"></a>
 
-Umbra is an independent software studio founded by [@notzenco](https://github.com/notzenco). We make developer tools, security tooling and privacy apps that run locally, keep your data where it is, and ask before they act.
+Umbra is the house brand. The Umbra account gives you one sign-in, and every plan and subscription, for every product across Umbra's brands.
 
-### Axio
+### Brands
+
+- **[Umbra Nexus](https://github.com/umbra-nexus)**: security for people: passwords, one-time codes, passkeys, devices and AI agents.
+- **[Axio](https://github.com/axio-sh)**: one place to work with AI agents ([axio.sh](https://axio.sh)).
+- **[Omnel](https://github.com/omnel)**: the platform for building and running software ([omnel.me](https://omnel.me)).
+- **[Evade](https://github.com/evade-fail)**: products that each help you evade a kind of failure ([evade.fail](https://evade.fail)).
+- **[Umbra Ninja](https://github.com/umbra-ninja)**: small, sharp one-off tools ([umbra.ninja](https://umbra.ninja)).
+- **[Vexel](https://github.com/vexel-sh)**: the Discord bot ([vexel.sh](https://vexel.sh)).
+
+### Axio tools
 
 <a href="https://github.com/umbra-me/axio"><img src="https://github.com/umbra-me/.github/raw/main/profile/assets/card-axio.svg" alt="axio: the coding agent" width="49%"></a>
 <a href="https://github.com/umbra-me/axio-local"><img src="https://github.com/umbra-me/.github/raw/main/profile/assets/card-axio-local.svg" alt="axio-local: run coding agents on local models" width="49%"></a>
@@ -11,15 +20,12 @@ Umbra is an independent software studio founded by [@notzenco](https://github.co
 
 Also: [`axio-sh`](https://github.com/umbra-me/axio-sh) (the [axio.sh](https://axio.sh) website and install scripts)
 
-### In the works
-
-Security and privacy tools, released here as they're ready.
-
 ### More
 
-- **Security reports:** use the contact on [umbra.me](https://umbra.me), not public issues
+- **Website:** [umbra.me](https://umbra.me)
+- **Security reports:** [umbral.au/security](https://umbral.au/security), not public issues
 - **Contributing:** issues and pull requests are welcome on any public repository
 
 ---
 
-[umbra.me](https://umbra.me) · [axio.sh](https://axio.sh) · [@notzenco](https://github.com/notzenco)
+Umbra is operated by [Umbral](https://umbral.au) in Perth, Western Australia.
